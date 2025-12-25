@@ -1,0 +1,6 @@
+services:
+  inventoryapp:
+    image: ${DOCKER_REGISTRY-}inventoryapp
+    build:
+      context: .
+      dockerfile: InventoryApp/Dockerfile
